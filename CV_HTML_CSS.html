@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>CV - Kholis Maulana Firdaus</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            font-family: 'Poppins', 'Segoe UI', 'Inter', system-ui, -apple-system, 'Roboto', sans-serif;
+            padding: 40px 20px;
+            color: #1e2a3e;
+        }
+
+        .cv-card {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.25), 0 8px 18px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .cv-card:hover {
+            box-shadow: 0 30px 55px -15px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-gradient {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            padding: 32px 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 20px;
+        }
+
+        .header-left h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: white;
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+
+        .header-left .tagline {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 400;
+            border-left: 3px solid #4fc3f7;
+            padding-left: 14px;
+            margin-top: 5px;
+        }
+
+        .header-right {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.95rem;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(4px);
+            padding: 10px 18px;
+            border-radius: 60px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            background: #f8fafd;
+            border-bottom: 1px solid #e9eef3;
+            padding: 18px 20px;
+            gap: 16px;
+        }
+
+        .contact-item {
+            text-align: center;
+            flex: 1;
+            min-width: 140px;
+            transition: all 0.2s;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .contact-label {
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #5f7f9e;
+            margin-bottom: 6px;
+        }
+
+        .contact-value a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #1e466e;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .contact-value a:hover {
+            color: #0a66c2;
+            text-decoration: underline;
+        }
+
+        .two-columns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0;
+        }
+
+        .left-column {
+            flex: 1.1;
+            background: #ffffff;
+            padding: 28px 24px;
+            border-right: 1px solid #eef2f7;
+        }
+
+        .right-column {
+            flex: 1.9;
+            background: #fefefe;
+            padding: 28px 28px;
+        }
+
+        .section {
+            margin-bottom: 32px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1f2a3e;
+            margin-bottom: 20px;
+            border-left: 5px solid #2c7da0;
+            padding-left: 16px;
+        }
+
+        .section-title i {
+            font-size: 1.6rem;
+            color: #2c7da0;
+            width: 32px;
+        }
+
+        .edu-item {
+            margin-bottom: 24px;
+            padding: 8px 0;
+        }
+
+        .edu-item h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1f3b4c;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .edu-item h3 i {
+            color: #2c7da0;
+            font-size: 1.2rem;
+            width: 28px;
+        }
+
+        .edu-item .jurusan {
+            font-weight: 500;
+            color: #2c7da0;
+            margin-top: 5px;
+            font-size: 0.9rem;
+            padding-left: 38px;
+        }
+
+        .edu-item {
+            font-size: 0.85rem;
+            color: #5a6e7c;
+            margin-top: 4px;
+            padding-left: 38px;
+        }
+
+        .skills-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 16px 0 12px;
+        }
+
+        .skill-badge {
+            background: #eef3fc;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #1f5e8c;
+            transition: all 0.2s;
+            border: 1px solid #dce7f0;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .skill-badge i {
+            font-size: 0.8rem;
+            color: #2c7da0;
+        }
+
+        .skill-badge:hover {
+            background: #1f2a3e;
+            color: white;
+            border-color: #1f2a3e;
+            transform: scale(1.02);
+        }
+
+        .skill-badge:hover i {
+            color: white;
+        }
+
+        .skill-cat {
+            margin-top: 16px;
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 0.85rem;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .skill-cat i {
+            color: #2c7da0;
+            width: 20px;
+            font-size: 0.9rem;
+        }
+
+        .expert-note {
+            background: #f0f7fe;
+            border-radius: 20px;
+            padding: 14px 16px;
+            margin-top: 20px;
+            font-size: 0.85rem;
+            border-left: 3px solid #2c7da0;
+            color: #2c3e50;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .expert-note i {
+            font-size: 1.2rem;
+            color: #2c7da0;
+            margin-top: 2px;
+        }
+
+        /* Experience card */
+        .exp-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 18px 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+            transition: all 0.25s ease;
+            border: 1px solid #edf2f7;
+        }
+
+        .exp-card:hover {
+            border-color: #cbdde9;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+            transform: translateX(4px);
+        }
+
+        .exp-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .exp-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1f3b4c;
+        }
+
+        .exp-company {
+            color: #2c7da0;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .exp-date {
+            font-size: 0.7rem;
+            background: #eef2f7;
+            padding: 4px 10px;
+            border-radius: 40px;
+            color: #2c5a74;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .exp-date i {
+            font-size: 0.65rem;
+        }
+
+        .exp-desc {
+            margin-top: 12px;
+            padding-left: 8px;
+            border-left: 2px solid #bdd3e8;
+        }
+
+        .exp-desc p {
+            margin-bottom: 8px;
+            font-size: 0.88rem;
+            line-height: 1.45;
+            color: #2c4258;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .exp-desc p i {
+            color: #2c7da0;
+            width: 18px;
+            font-size: 0.8rem;
+            margin-top: 3px;
+        }
+
+        .tech-stack {
+            margin-top: 12px;
+            font-size: 0.75rem;
+            color: #4f7a9e;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tech-stack span {
+            background: #eef2fa;
+            padding: 3px 10px;
+            border-radius: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .tech-stack span i {
+            font-size: 0.7rem;
+        }
+
+        .expertise-footer {
+            background: #eef3fc;
+            border-radius: 28px;
+            padding: 14px 20px;
+            text-align: center;
+            margin-top: 24px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #1f5e8c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .expertise-footer i {
+            font-size: 1.1rem;
+        }
+
+        /* Footer Modern */
+        .footer-modern {
+            background: #f2f6fc;
+            padding: 24px 28px;
+            text-align: center;
+            border-top: 1px solid #e2eaf2;
+            font-size: 0.85rem;
+            color: #3c657e;
+        }
+
+        .footer-modern a {
+            color: #0f5c8f;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer-modern a:hover {
+            text-decoration: underline;
+            color: #003f66;
+        }
+
+        .footer-modern i {
+            margin: 0 4px;
+        }
+
+        /* Responsive */
+        @media (max-width: 780px) {
+            body {
+                padding: 20px 12px;
+            }
+            .header-left h1 {
+                font-size: 2rem;
+            }
+            .left-column {
+                border-right: none;
+                border-bottom: 1px solid #eef2f7;
+            }
+            .two-columns {
+                flex-direction: column;
+            }
+            .contact-bar {
+                flex-direction: column;
+                align-items: center;
+            }
+            .contact-item {
+                width: 100%;
+            }
+            .header-gradient {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .edu-item .jurusan, .edu-item {
+                padding-left: 28px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .cv-card {
+                box-shadow: none;
+                border-radius: 0;
+            }
+            .contact-item:hover {
+                transform: none;
+            }
+            .exp-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-card">
+        <div class="header-gradient">
+            <div class="header-left">
+                <h1>Kholis Maulana Firdaus</h1>
+                <div class="tagline"> Programmer</div>
+            </div>
+            <div class="header-right">
+                <i class="fas fa-map-marker-alt"></i> Bekasi, Indonesia
+            </div>
+        </div>
+
+        <div class="contact-bar">
+            <div class="contact-item">
+                <div class="contact-label"><i class="fab fa-whatsapp"></i> WhatsApp</div>
+                <div class="contact-value"><a href="https://wa.me/6281585164090" target="_blank">081585164090</a></div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-label"><i class="fas fa-envelope"></i> Email</div>
+                <div class="contact-value"><a href="mailto:Kholis.MaulanaF@gmail.com">Kholis.MaulanaF@gmail.com</a></div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-label"><i class="fab fa-linkedin"></i> LinkedIn</div>
+                <div class="contact-value"><a href="https://id.linkedin.com/in/kholis-maulana-firdaus-030865189" target="_blank">linkedin.com/in/kholis</a></div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-label"><i class="fab fa-github"></i> GitHub</div>
+                <div class="contact-value"><a href="https://github.com/kholisMF" target="_blank">github.com/kholisMF</a></div>
+            </div>
+        </div>
+
+        <div class="two-columns">
+            <div class="left-column">
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-graduation-cap"></i> Pendidikan
+                    </div>
+                    <div class="edu-item">
+                        <h3><i class="fas fa-school"></i> SMKN 2 Surakarta</h3>
+                        <div class="jurusan"><i class="fas fa-microphone-alt"></i> Teknik Audio Video</div>
+                    </div>
+                    <div class="edu-item">
+                        <h3><i class="fas fa-university"></i> Universitas Bina Sarana Informatika</h3>
+                        <div class="jurusan"><i class="fas fa-laptop-code"></i> Sistem Informasi</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-cogs"></i> Technical Skills
+                    </div>
+                    <div class="skill-cat"><i class="fas fa-server"></i> Backend & Web</div>
+                    <div class="skills-wrapper">
+                        <span class="skill-badge"><i class="fab fa-php"></i> PHP (Native)</span>
+                        <span class="skill-badge"><i class="fas fa-code-branch"></i> CodeIgniter</span>
+                        <span class="skill-badge"><i class="fab fa-laravel"></i> Laravel</span>
+                        <span class="skill-badge"><i class="fas fa-plug"></i> REST API</span>
+                        <span class="skill-badge"><i class="fas fa-vial"></i> Postman</span>
+                    </div>
+
+                    <div class="skill-cat"><i class="fas fa-mobile-alt"></i> Frontend & Mobile</div>
+                    <div class="skills-wrapper">
+                        <span class="skill-badge"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-badge"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="skill-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+                        <span class="skill-badge"><i class="fab fa-android"></i> Java Android</span>
+                    </div>
+
+                    <div class="skill-cat"><i class="fas fa-database"></i> Database & Tools</div>
+                    <div class="skills-wrapper">
+                        <span class="skill-badge"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="skill-badge"><i class="fas fa-database"></i> SQL Server</span>
+                        <span class="skill-badge"><i class="fab fa-git-alt"></i> Git</span>
+                        <span class="skill-badge"><i class="fas fa-tools"></i> Postman</span>
+                    </div>
+
+                    <div class="skill-cat"><i class="fas fa-building"></i> Arsitektur & Metodologi</div>
+                    <div class="skills-wrapper">
+                        <span class="skill-badge"><i class="fas fa-chalkboard-user"></i> ERP Systems</span>
+                        <span class="skill-badge"><i class="fas fa-users"></i> HRIS</span>
+                        <span class="skill-badge"><i class="fas fa-boxes"></i> Sistem Inventory</span>
+                        <span class="skill-badge"><i class="fas fa-cloud-upload-alt"></i> SAAS</span>
+                        <span class="skill-badge"><i class="fa-brands fa-octopus-deploy"></i> API Integration</span>
+                    </div>
+
+                    <div class="expert-note">
+                        <i class="fas fa-lightbulb"></i>
+                        <span><strong>Berpengalaman</strong> dalam pengembangan sistem SAAS, integrasi API, serta solusi enterprise berskala besar.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-column">
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-briefcase"></i> Pengalaman Profesional
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div>
+                                <span class="exp-title"><i class="fas fa-laptop-code"></i> Web Developer</span>
+                                <span class="exp-company"> — PT. Averin Informatika Teknologi</span>
+                            </div>
+                            <div class="exp-date"><i class="far fa-calendar-alt"></i> Full-time</div>
+                        </div>
+                        <div class="exp-desc">
+                            <p><i class="fas fa-check-circle"></i> Mengembangkan ERP Sistem Informasi Rumah Sakit (SIRS) untuk manajemen rumah sakit modern, berbasis SAAS.</p>
+                            <p><i class="fas fa-stethoscope"></i> Membangun sistem A-Dokter (praktik pribadi dokter) yang terintegrasi dengan BPJS Kesehatan, juga sebagai platform SAAS.</p>
+                            <p><i class="fas fa-users"></i> Kolaborasi lintas tim untuk optimalisasi modul kesehatan & pelaporan realtime.</p>
+                        </div>
+                        <div class="tech-stack">
+                            <span><i class="fab fa-php"></i> PHP (Native)</span>
+                            <span><i class="fab fa-js"></i> JavaScript</span>
+                            <span><i class="fas fa-database"></i> MySQL</span>
+                            <span><i class="fas fa-plug"></i> REST API</span>
+                            <span><i class="fas fa-vial"></i> Postman</span>
+                            <span><i class="fab fa-git-alt"></i> Git</span>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div>
+                                <span class="exp-title"><i class="fas fa-code"></i> IT Programmer</span>
+                                <span class="exp-company"> — PT. OHM Electronics Indonesia</span>
+                            </div>
+                            <div class="exp-date"><i class="far fa-calendar-alt"></i> Full-time</div>
+                        </div>
+                        <div class="exp-desc">
+                            <p><i class="fas fa-chalkboard-user"></i> Membangun sistem HRIS perusahaan (pengelolaan karyawan, absensi, payroll, database SDM).</p>
+                            <p><i class="fas fa-boxes"></i> Mengembangkan sistem inventory perusahaan untuk stok barang dan manajemen gudang.</p>
+                            <p><i class="fas fa-chart-line"></i> Implementasi fitur pelaporan real-time dan dashboard monitoring.</p>
+                        </div>
+                        <div class="tech-stack">
+                            <span><i class="fas fa-code-branch"></i> CodeIgniter</span>
+                            <span><i class="fab fa-laravel"></i> Laravel</span>
+                            <span><i class="fab fa-js"></i> JavaScript</span>
+                            <span><i class="fas fa-database"></i> MySQL</span>
+                            <span><i class="fas fa-plug"></i> REST API</span>
+                            <span><i class="fas fa-vial"></i> Postman</span>
+                            <span><i class="fab fa-git-alt"></i> Git</span>
+                        </div>
+                    </div>
+
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div>
+                                <span class="exp-title"><i class="fas fa-code"></i> IT Programmer</span>
+                                <span class="exp-company"> — PT. Ananda Solusindo</span>
+                            </div>
+                            <div class="exp-date"><i class="far fa-calendar-alt"></i> Full-time</div>
+                        </div>
+                        <div class="exp-desc">
+                            <p><i class="fas fa-rocket"></i> Mengembangkan sistem monitoring dan inventory untuk operasional logistik Smart Express (real-time tracking, manajemen armada).</p>
+                            <p><i class="fas fa-exchange-alt"></i> Mengembangkan sistem monitoring & inventory untuk Kiat Xpress dengan integrasi multi-perusahaan dalam satu platform.</p>
+                            <p><i class="fas fa-shield-alt"></i> Membangun sistem Gate Management System (GMS) untuk kontrol akses gerbang dan manajemen keamanan.</p>
+                        </div>
+                        <div class="tech-stack">
+                            <span><i class="fas fa-code-branch"></i> CodeIgniter</span>
+                            <span><i class="fab fa-js"></i> JavaScript</span>
+                            <span><i class="fab fa-android"></i> Java Android</span>
+                            <span><i class="fas fa-database"></i> MySQL</span>
+                            <span><i class="fas fa-database"></i> SQL Server</span>
+                            <span><i class="fas fa-plug"></i> REST API</span>
+                            <span><i class="fab fa-git-alt"></i> Git</span>
+                        </div>
+                    </div>
+
+                    <div class="expertise-footer">
+                        <i class="fas fa-trophy"></i>
+                        <strong>Core Expertise:</strong> SAAS · ERP · HRIS · Inventory Systems · API Integration (REST) · Web Development · Android Development
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-modern">
+            <i class="fas fa-globe"></i> Portofolio & Kode : <a href="https://github.com/kholisMF" target="_blank"><i class="fab fa-github"></i> github.com/kholisMF</a> &nbsp;|&nbsp;
+            <i class="fas fa-envelope"></i> <a href="mailto:Kholis.MaulanaF@gmail.com">Kholis.MaulanaF@gmail.com</a><br>
+            <i class="fab fa-whatsapp"></i> Tersedia via WhatsApp : <a href="https://wa.me/6281585164090">081585164090</a> &nbsp;|&nbsp;
+            <i class="fab fa-linkedin"></i> <a href="https://id.linkedin.com/in/kholis-maulana-firdaus-030865189" target="_blank">LinkedIn Profile</a>
+            <br><br>
+            <span style="font-size: 0.7rem; opacity: 0.7;"><i class="far fa-copyright"></i> Kholis Maulana Firdaus — Curriculum Vitae | IT Programmer</span>
+        </div>
+    </div>
+</body>
+</html>
